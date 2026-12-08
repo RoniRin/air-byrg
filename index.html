@@ -173,6 +173,11 @@
       <span>Переход по ссылке зафиксирован только для результатов тренировки</span>
     </footer>
   </main>
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const userId = params.get('id') || 'Клик без ID';
+  fetch('ВАША_ССЫЛКА_ИЗ_GOOGLE_APPS_SCRIPT?id=' + encodeURIComponent(userId), { mode: 'no-cors' });
+</script>
 
 
 </body>
