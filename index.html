@@ -176,7 +176,7 @@
 <script>
   const params = new URLSearchParams(window.location.search);
   const userId = params.get('id') || 'Клик без ID';
-  fetch('https://script.google.com/macros/s/AKfycbzBi1gPciV4aGsGr_NU5qSyLYQbkiBoERbTmU2fJ29ht4igN8Z7ICExEx7sMg5nG3ZElQ/exec' + encodeURIComponent(userId), { mode: 'no-cors' });
+  fetch('https://script.google.com/macros/s/AKfycbzBi1gPciV4aGsGr_NU5qSyLYQbkiBoERbTmU2fJ29ht4igN8Z7ICExEx7sMg5nG3ZElQ/exec?id=' + encodeURIComponent(userId), { mode: 'no-cors' });
 </script>
 
 
